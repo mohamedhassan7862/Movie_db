@@ -1,0 +1,81 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    box-sizing: border-box;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: #081425;
+    color: #e8ddd0;
+    font-family: 'Inter', sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    min-height: 100vh;
+  }
+
+  ::-webkit-scrollbar {
+    width: 6px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: #111c2d;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: #2a3548;
+    border-radius: 3px;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: #f59e0b;
+  }
+}
+
+@layer utilities {
+  .skeleton {
+    background: linear-gradient(
+      90deg,
+      #152031 25%,
+      #1f2a3c 50%,
+      #152031 75%
+    );
+    background-size: 700px 100%;
+    animation: shimmer 1.8s infinite linear;
+  }
+
+  .glass {
+    background: rgba(42, 53, 72, 0.6);
+    backdrop-filter: blur(24px);
+    -webkit-backdrop-filter: blur(24px);
+  }
+
+  .text-gradient {
+    background: linear-gradient(135deg, #f59e0b, #ffc174);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  .rating-glow {
+    text-shadow: 0 0 12px rgba(245, 158, 11, 0.4);
+  }
+
+  .card-hover {
+    transition: transform 0.3s ease, background-color 0.3s ease;
+  }
+
+  .card-hover:hover {
+    transform: scale(1.02);
+  }
+
+  .page-enter {
+    animation: fadeIn 0.4s ease-out;
+  }
+}
